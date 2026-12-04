@@ -21,7 +21,7 @@
     "crowdin:upload": "npm run write-i18n && crowdin upload"
   },
   "dependencies": {
-    "@crowdin/cli": "^3.19.4",
+    "@crowdin/cli": "^5.6.1",
     "@docusaurus/core": "^3.8.0",
     "@docusaurus/plugin-google-gtag": "^3.8.0",
     "@docusaurus/preset-classic": "^3.8.0",
